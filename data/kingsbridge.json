@@ -1,0 +1,2253 @@
+{
+  "meters": [
+    {
+      "id": "m1",
+      "lat": 40.8825,
+      "lng": -73.9012,
+      "street": "Broadway",
+      "crossStreet": "W 231st St",
+      "rateZone": "Zone 2",
+      "ratePerHour": 3.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m2",
+      "lat": 40.883,
+      "lng": -73.901,
+      "street": "Broadway",
+      "crossStreet": "W 232nd St",
+      "rateZone": "Zone 2",
+      "ratePerHour": 3.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m3",
+      "lat": 40.8835,
+      "lng": -73.9008,
+      "street": "Broadway",
+      "crossStreet": "W 233rd St",
+      "rateZone": "Zone 2",
+      "ratePerHour": 3.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m4",
+      "lat": 40.884,
+      "lng": -73.9005,
+      "street": "Broadway",
+      "crossStreet": "W 234th St",
+      "rateZone": "Zone 2",
+      "ratePerHour": 3.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m5",
+      "lat": 40.8818,
+      "lng": -73.9025,
+      "street": "Corlear Ave",
+      "crossStreet": "W 231st St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m6",
+      "lat": 40.8822,
+      "lng": -73.902,
+      "street": "Corlear Ave",
+      "crossStreet": "W 232nd St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m7",
+      "lat": 40.8828,
+      "lng": -73.9015,
+      "street": "Corlear Ave",
+      "crossStreet": "W 233rd St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m8",
+      "lat": 40.8805,
+      "lng": -73.904,
+      "street": "Bailey Ave",
+      "crossStreet": "W 230th St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m9",
+      "lat": 40.881,
+      "lng": -73.9035,
+      "street": "Bailey Ave",
+      "crossStreet": "W 231st St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m10",
+      "lat": 40.8815,
+      "lng": -73.903,
+      "street": "Bailey Ave",
+      "crossStreet": "W 232nd St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m11",
+      "lat": 40.8795,
+      "lng": -73.898,
+      "street": "Exterior St",
+      "crossStreet": "W 230th St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m12",
+      "lat": 40.88,
+      "lng": -73.8975,
+      "street": "Exterior St",
+      "crossStreet": "W 231st St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m13",
+      "lat": 40.8845,
+      "lng": -73.899,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 234th St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m14",
+      "lat": 40.885,
+      "lng": -73.8985,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 235th St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    },
+    {
+      "id": "m15",
+      "lat": 40.8855,
+      "lng": -73.898,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 236th St",
+      "rateZone": "Zone 1",
+      "ratePerHour": 2.5,
+      "hours": "7AM-7PM Mon-Sat",
+      "timeLimit": "2 Hours"
+    }
+  ],
+  "signs": [
+    {
+      "street": "Broadway",
+      "crossStreet": "W 231st St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | NO STANDING 4-7PM MON-FRI"
+    },
+    {
+      "street": "Broadway",
+      "crossStreet": "W 232nd St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | NO STANDING 4-7PM MON-FRI"
+    },
+    {
+      "street": "Broadway",
+      "crossStreet": "W 233rd St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | NO STANDING 4-7PM MON-FRI"
+    },
+    {
+      "street": "Broadway",
+      "crossStreet": "W 234th St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | NO STANDING 4-7PM MON-FRI"
+    },
+    {
+      "street": "Corlear Ave",
+      "crossStreet": "W 231st St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING TUE/THU 8-11AM"
+    },
+    {
+      "street": "Corlear Ave",
+      "crossStreet": "W 232nd St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING MON/WED 8-11AM"
+    },
+    {
+      "street": "Corlear Ave",
+      "crossStreet": "W 233rd St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING TUE/THU 8-11AM"
+    },
+    {
+      "street": "Bailey Ave",
+      "crossStreet": "W 230th St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING MON/WED 8-11AM"
+    },
+    {
+      "street": "Bailey Ave",
+      "crossStreet": "W 231st St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING TUE/THU 8-11AM"
+    },
+    {
+      "street": "Bailey Ave",
+      "crossStreet": "W 232nd St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING MON/WED 8-11AM"
+    },
+    {
+      "street": "Exterior St",
+      "crossStreet": "W 230th St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | NO STOPPING ANYTIME"
+    },
+    {
+      "street": "Exterior St",
+      "crossStreet": "W 231st St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING MON/WED 8-11AM"
+    },
+    {
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 234th St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING TUE/THU 8-11AM"
+    },
+    {
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 235th St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING MON/WED 8-11AM"
+    },
+    {
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 236th St",
+      "text": "2 HR PARKING 7AM-7PM MON-SAT | STREET CLEANING TUE/THU 8-11AM"
+    }
+  ],
+  "summonses": [
+    {
+      "lat": 40.87758110758964,
+      "lng": -73.89502834656625,
+      "street": "Exterior St",
+      "crossStreet": "W 233rd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2024-12-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88928124359375,
+      "lng": -73.90611682980516,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-06-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88411080545245,
+      "lng": -73.90249261364986,
+      "street": "Corlear Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-09-28",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887247742273765,
+      "lng": -73.90714536540885,
+      "street": "Corlear Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-04-06",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8812936564833,
+      "lng": -73.8953691339863,
+      "street": "Exterior St",
+      "crossStreet": "W 235th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-05-21",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887923789627045,
+      "lng": -73.90500577536774,
+      "street": "Bailey Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-05-02",
+      "precinct": 50
+    },
+    {
+      "lat": 40.888246183863764,
+      "lng": -73.90248784815915,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-05-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87874680681108,
+      "lng": -73.89729182320166,
+      "street": "Broadway",
+      "crossStreet": "W 236th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-03-23",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88087797787278,
+      "lng": -73.90300853734497,
+      "street": "Exterior St",
+      "crossStreet": "W 233rd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-04-01",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8885148131765,
+      "lng": -73.90656774322284,
+      "street": "Exterior St",
+      "crossStreet": "W 231st St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-08-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87826189525646,
+      "lng": -73.8927088234127,
+      "street": "Exterior St",
+      "crossStreet": "W 232nd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-02-08",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87658108111236,
+      "lng": -73.90354070682116,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-03-24",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88750170794987,
+      "lng": -73.89546555321137,
+      "street": "Bailey Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-03-08",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87975930385684,
+      "lng": -73.90345679082587,
+      "street": "Corlear Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-02-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87483497954853,
+      "lng": -73.89561631832437,
+      "street": "Broadway",
+      "crossStreet": "W 233rd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-07-09",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88505042923337,
+      "lng": -73.89377316562903,
+      "street": "Corlear Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-01-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88123581218866,
+      "lng": -73.90409184595,
+      "street": "Exterior St",
+      "crossStreet": "W 233rd St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-08-05",
+      "precinct": 50
+    },
+    {
+      "lat": 40.875099513865884,
+      "lng": -73.89811384850779,
+      "street": "Corlear Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2024-12-31",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88559147863771,
+      "lng": -73.90647145995636,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-02-24",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87755487943029,
+      "lng": -73.90652864539439,
+      "street": "Bailey Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2024-12-23",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887427884809746,
+      "lng": -73.89705987611433,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-09-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88429437966425,
+      "lng": -73.89962906581242,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-04-24",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88862872779333,
+      "lng": -73.89427560663123,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-03-19",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88189014172494,
+      "lng": -73.90112298658742,
+      "street": "Bailey Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-01-13",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87692375272813,
+      "lng": -73.90058015207616,
+      "street": "Broadway",
+      "crossStreet": "W 234th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-07-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.881779487977255,
+      "lng": -73.90575793447712,
+      "street": "Corlear Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-05-18",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88275771914446,
+      "lng": -73.89816668448974,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-05-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88937467993482,
+      "lng": -73.90108042894151,
+      "street": "Corlear Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-05-16",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87951672527978,
+      "lng": -73.90585141537396,
+      "street": "Corlear Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-10-18",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88545998052739,
+      "lng": -73.89678827156744,
+      "street": "Exterior St",
+      "crossStreet": "W 231st St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-07-08",
+      "precinct": 50
+    },
+    {
+      "lat": 40.886246268749865,
+      "lng": -73.90074002486254,
+      "street": "Bailey Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-08-30",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88627234953758,
+      "lng": -73.8957871817971,
+      "street": "Corlear Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-06-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88592468441891,
+      "lng": -73.90250079849562,
+      "street": "Exterior St",
+      "crossStreet": "W 236th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-11-08",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87956654786914,
+      "lng": -73.90076066014431,
+      "street": "Broadway",
+      "crossStreet": "W 236th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-08-19",
+      "precinct": 50
+    },
+    {
+      "lat": 40.883916788135046,
+      "lng": -73.89591011794418,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-07-04",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87612023132092,
+      "lng": -73.89568590911136,
+      "street": "Exterior St",
+      "crossStreet": "W 236th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-07-26",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8852619961556,
+      "lng": -73.89608451770961,
+      "street": "Exterior St",
+      "crossStreet": "W 235th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-10-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.875223807798804,
+      "lng": -73.9049702040931,
+      "street": "Corlear Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-04-26",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88016347157012,
+      "lng": -73.89537863760374,
+      "street": "Corlear Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-11-21",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8862831262085,
+      "lng": -73.90307423639058,
+      "street": "Exterior St",
+      "crossStreet": "W 235th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-02-25",
+      "precinct": 50
+    },
+    {
+      "lat": 40.878603774267575,
+      "lng": -73.8971550710318,
+      "street": "Exterior St",
+      "crossStreet": "W 234th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-03-05",
+      "precinct": 50
+    },
+    {
+      "lat": 40.883897678484,
+      "lng": -73.90233680865458,
+      "street": "Bailey Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-09-25",
+      "precinct": 50
+    },
+    {
+      "lat": 40.878448932164844,
+      "lng": -73.89825348767779,
+      "street": "Bailey Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-10-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887416219108175,
+      "lng": -73.9064765013903,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-08-22",
+      "precinct": 50
+    },
+    {
+      "lat": 40.879577511881934,
+      "lng": -73.9031531328663,
+      "street": "Broadway",
+      "crossStreet": "W 231st St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-04-01",
+      "precinct": 50
+    },
+    {
+      "lat": 40.882421606254084,
+      "lng": -73.90742362159098,
+      "street": "Bailey Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-03-07",
+      "precinct": 50
+    },
+    {
+      "lat": 40.874582368690106,
+      "lng": -73.90559292600523,
+      "street": "Bailey Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-07-18",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88116758849459,
+      "lng": -73.90233490431787,
+      "street": "Broadway",
+      "crossStreet": "W 231st St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-01-09",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88683198716902,
+      "lng": -73.9006948801378,
+      "street": "Exterior St",
+      "crossStreet": "W 235th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-12-24",
+      "precinct": 50
+    },
+    {
+      "lat": 40.888059969530026,
+      "lng": -73.90577429263789,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-12-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8759130695623,
+      "lng": -73.90448558861088,
+      "street": "Corlear Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-08-30",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88939079998356,
+      "lng": -73.90511019100752,
+      "street": "Bailey Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-03-29",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88682139552959,
+      "lng": -73.89914301537769,
+      "street": "Corlear Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-04-08",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87697430175922,
+      "lng": -73.90300294590531,
+      "street": "Bailey Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-11-13",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87563581636684,
+      "lng": -73.89519779232057,
+      "street": "Exterior St",
+      "crossStreet": "W 236th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-01-29",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87777933217105,
+      "lng": -73.8939883213485,
+      "street": "Broadway",
+      "crossStreet": "W 230th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-07-19",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8810710103671,
+      "lng": -73.89342803922379,
+      "street": "Corlear Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-03-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87644193539167,
+      "lng": -73.90318192405097,
+      "street": "Broadway",
+      "crossStreet": "W 233rd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-01-21",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88544884483672,
+      "lng": -73.89947247822666,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-06-16",
+      "precinct": 50
+    },
+    {
+      "lat": 40.874859322771506,
+      "lng": -73.8987238794164,
+      "street": "Bailey Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-05-13",
+      "precinct": 50
+    },
+    {
+      "lat": 40.876191957867114,
+      "lng": -73.90617583574037,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-03-26",
+      "precinct": 50
+    },
+    {
+      "lat": 40.883948024002606,
+      "lng": -73.90352692095442,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-06-23",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8772968890237,
+      "lng": -73.89510321593468,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-03-15",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87498810961996,
+      "lng": -73.89782379823474,
+      "street": "Bailey Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-10-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88590464965927,
+      "lng": -73.89297892678398,
+      "street": "Corlear Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-10-24",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88656077281778,
+      "lng": -73.89732149831225,
+      "street": "Corlear Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-04-06",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88257504895094,
+      "lng": -73.90670380146885,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2024-12-25",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88502152622587,
+      "lng": -73.89291008654436,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-07-18",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87673369149233,
+      "lng": -73.90593754224972,
+      "street": "Bailey Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-11-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88479062726524,
+      "lng": -73.90227265379468,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-10-01",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88388284751594,
+      "lng": -73.89482622678582,
+      "street": "Corlear Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-05-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88762510655581,
+      "lng": -73.90306124208125,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-01-13",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87493554824561,
+      "lng": -73.90440309715859,
+      "street": "Corlear Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-08-06",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88854095241075,
+      "lng": -73.9026065689257,
+      "street": "Broadway",
+      "crossStreet": "W 234th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-06-17",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88720570831039,
+      "lng": -73.90660275506355,
+      "street": "Corlear Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-01-23",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88672215780315,
+      "lng": -73.89858085325945,
+      "street": "Exterior St",
+      "crossStreet": "W 236th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-08-10",
+      "precinct": 50
+    },
+    {
+      "lat": 40.881125625535624,
+      "lng": -73.90363052390398,
+      "street": "Broadway",
+      "crossStreet": "W 236th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-04-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87716267507582,
+      "lng": -73.89276073437297,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-10-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88275512008541,
+      "lng": -73.90283293863719,
+      "street": "Bailey Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-09-02",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8848995499401,
+      "lng": -73.904315821834,
+      "street": "Corlear Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2024-12-25",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88008703780072,
+      "lng": -73.90162778082669,
+      "street": "Exterior St",
+      "crossStreet": "W 231st St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-06-08",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87915051880134,
+      "lng": -73.90318798740299,
+      "street": "Exterior St",
+      "crossStreet": "W 230th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-06-09",
+      "precinct": 50
+    },
+    {
+      "lat": 40.877275888606654,
+      "lng": -73.900483763234,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-08-23",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887100502360134,
+      "lng": -73.90294818512132,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2024-12-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88607360693829,
+      "lng": -73.90218680933238,
+      "street": "Exterior St",
+      "crossStreet": "W 234th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-11-09",
+      "precinct": 50
+    },
+    {
+      "lat": 40.875783203094905,
+      "lng": -73.89747157996497,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-05-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88651633983769,
+      "lng": -73.89649538263217,
+      "street": "Corlear Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-02-28",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88199906798349,
+      "lng": -73.90263054415396,
+      "street": "Broadway",
+      "crossStreet": "W 230th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-06-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87596008551786,
+      "lng": -73.89322351127551,
+      "street": "Bailey Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-06-07",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88615304735193,
+      "lng": -73.8948412418219,
+      "street": "Corlear Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-07-17",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88735114716819,
+      "lng": -73.90345532616148,
+      "street": "Exterior St",
+      "crossStreet": "W 235th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-10-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88904204749747,
+      "lng": -73.9022686629386,
+      "street": "Broadway",
+      "crossStreet": "W 236th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-09-21",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88306091829841,
+      "lng": -73.89473204792154,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-09-09",
+      "precinct": 50
+    },
+    {
+      "lat": 40.881835095475836,
+      "lng": -73.90478968057248,
+      "street": "Broadway",
+      "crossStreet": "W 230th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-08-15",
+      "precinct": 50
+    },
+    {
+      "lat": 40.883717942996334,
+      "lng": -73.9031547845455,
+      "street": "Exterior St",
+      "crossStreet": "W 230th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-05-02",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88412660383973,
+      "lng": -73.90122527159531,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-06-22",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88196535273755,
+      "lng": -73.8985898441128,
+      "street": "Bailey Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-07-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8883906691134,
+      "lng": -73.89830156789357,
+      "street": "Corlear Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-03-02",
+      "precinct": 50
+    },
+    {
+      "lat": 40.889247969888075,
+      "lng": -73.90616109416446,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-11-24",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88358159623297,
+      "lng": -73.89861892544674,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-04-13",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88011840771581,
+      "lng": -73.90297949217863,
+      "street": "Exterior St",
+      "crossStreet": "W 233rd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-08-19",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87858066661084,
+      "lng": -73.90105157992235,
+      "street": "Broadway",
+      "crossStreet": "W 230th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-05-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87830775941754,
+      "lng": -73.90742554070066,
+      "street": "Corlear Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-02-10",
+      "precinct": 50
+    },
+    {
+      "lat": 40.888741917325476,
+      "lng": -73.90487576100018,
+      "street": "Bailey Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-10-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.886249912405276,
+      "lng": -73.90360861273047,
+      "street": "Corlear Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-01-02",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88438330502271,
+      "lng": -73.90386069935398,
+      "street": "Bailey Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2024-12-26",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88343048864579,
+      "lng": -73.90681481452633,
+      "street": "Bailey Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-04-17",
+      "precinct": 50
+    },
+    {
+      "lat": 40.875945495550084,
+      "lng": -73.90301037072093,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2024-12-30",
+      "precinct": 50
+    },
+    {
+      "lat": 40.878808778667675,
+      "lng": -73.90087941486055,
+      "street": "Bailey Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-08-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88352512224285,
+      "lng": -73.90722213673973,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2024-12-21",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88504196331172,
+      "lng": -73.89500196234522,
+      "street": "Corlear Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-03-29",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88016592152487,
+      "lng": -73.90313957284418,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-07-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.879919018015414,
+      "lng": -73.89836670424732,
+      "street": "Broadway",
+      "crossStreet": "W 232nd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2024-12-31",
+      "precinct": 50
+    },
+    {
+      "lat": 40.889331450821366,
+      "lng": -73.8965966081186,
+      "street": "Bailey Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2024-12-31",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8793432672425,
+      "lng": -73.90700662413069,
+      "street": "Exterior St",
+      "crossStreet": "W 236th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-10-17",
+      "precinct": 50
+    },
+    {
+      "lat": 40.877884266952094,
+      "lng": -73.90097396213724,
+      "street": "Exterior St",
+      "crossStreet": "W 231st St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-07-13",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87881063064094,
+      "lng": -73.90068625728598,
+      "street": "Corlear Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-09-02",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88881499912801,
+      "lng": -73.89810472747733,
+      "street": "Bailey Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-02-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.874796546741635,
+      "lng": -73.90185175776993,
+      "street": "Bailey Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-09-24",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8866826698888,
+      "lng": -73.9041834094509,
+      "street": "Corlear Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-08-11",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8797950787947,
+      "lng": -73.89983767338236,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-05-18",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88186261252301,
+      "lng": -73.89690911248228,
+      "street": "Exterior St",
+      "crossStreet": "W 231st St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-03-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87829598424712,
+      "lng": -73.9064188584054,
+      "street": "Bailey Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-03-06",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887047778714624,
+      "lng": -73.90223724713678,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-06-30",
+      "precinct": 50
+    },
+    {
+      "lat": 40.880191486311965,
+      "lng": -73.89477560157722,
+      "street": "Corlear Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-02-25",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87800507572266,
+      "lng": -73.90171036388577,
+      "street": "Bailey Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-02-11",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8824243816135,
+      "lng": -73.90033456207742,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-07-29",
+      "precinct": 50
+    },
+    {
+      "lat": 40.879032801465605,
+      "lng": -73.8935238462747,
+      "street": "Exterior St",
+      "crossStreet": "W 233rd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-11-09",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87759589023625,
+      "lng": -73.89955527087768,
+      "street": "Bailey Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-06-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8785548238451,
+      "lng": -73.90675506565323,
+      "street": "Corlear Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-07-16",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88363149141432,
+      "lng": -73.89567421156724,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-02-11",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88761468808498,
+      "lng": -73.89750449840666,
+      "street": "Exterior St",
+      "crossStreet": "W 236th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-04-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887892214912526,
+      "lng": -73.89787031266899,
+      "street": "Broadway",
+      "crossStreet": "W 232nd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-06-24",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8750586843242,
+      "lng": -73.90539658381269,
+      "street": "Corlear Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-06-16",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88413999218654,
+      "lng": -73.89807151779837,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-01-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88667840496923,
+      "lng": -73.90079478896149,
+      "street": "Broadway",
+      "crossStreet": "W 234th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-01-17",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88791680273274,
+      "lng": -73.90477275477578,
+      "street": "Bailey Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-03-30",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88208031286203,
+      "lng": -73.89568760209201,
+      "street": "Broadway",
+      "crossStreet": "W 230th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2024-12-18",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88525104072083,
+      "lng": -73.90074448397853,
+      "street": "Corlear Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-06-24",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88320049134572,
+      "lng": -73.89486303935219,
+      "street": "Broadway",
+      "crossStreet": "W 232nd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-03-11",
+      "precinct": 50
+    },
+    {
+      "lat": 40.879945671860774,
+      "lng": -73.89758465968676,
+      "street": "Broadway",
+      "crossStreet": "W 231st St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-06-03",
+      "precinct": 50
+    },
+    {
+      "lat": 40.878853445378816,
+      "lng": -73.89826324307306,
+      "street": "Corlear Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-11-11",
+      "precinct": 50
+    },
+    {
+      "lat": 40.884733014130695,
+      "lng": -73.89568904591275,
+      "street": "Broadway",
+      "crossStreet": "W 232nd St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-08-25",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88254051382571,
+      "lng": -73.8957952101923,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-08-04",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88525878623514,
+      "lng": -73.89785016171574,
+      "street": "Corlear Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-08-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887375738684334,
+      "lng": -73.90621956087885,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-06-23",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88484878013018,
+      "lng": -73.89989276319875,
+      "street": "Bailey Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-09-21",
+      "precinct": 50
+    },
+    {
+      "lat": 40.886963880983735,
+      "lng": -73.89803907918379,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-10-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.880855843455485,
+      "lng": -73.89497841799735,
+      "street": "Broadway",
+      "crossStreet": "W 234th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-11-05",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87982783272884,
+      "lng": -73.90747422155043,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-12-07",
+      "precinct": 50
+    },
+    {
+      "lat": 40.880634677451596,
+      "lng": -73.90505819909171,
+      "street": "Exterior St",
+      "crossStreet": "W 231st St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-05-05",
+      "precinct": 50
+    },
+    {
+      "lat": 40.884707685027614,
+      "lng": -73.90543648980862,
+      "street": "Bailey Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-11-17",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8798076846198,
+      "lng": -73.90578644060858,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-09-25",
+      "precinct": 50
+    },
+    {
+      "lat": 40.880651815707886,
+      "lng": -73.9069413849847,
+      "street": "Exterior St",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-05-11",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88644507773677,
+      "lng": -73.90712142672511,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-05-15",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887040769110264,
+      "lng": -73.90111999411958,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-03-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88333695582951,
+      "lng": -73.89538966472632,
+      "street": "Bailey Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-11-29",
+      "precinct": 50
+    },
+    {
+      "lat": 40.881914387696064,
+      "lng": -73.90000946216196,
+      "street": "Broadway",
+      "crossStreet": "W 233rd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-03-04",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87607735654011,
+      "lng": -73.89813677558588,
+      "street": "Broadway",
+      "crossStreet": "W 233rd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-09-29",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88467064574628,
+      "lng": -73.89778587961214,
+      "street": "Exterior St",
+      "crossStreet": "W 233rd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-04-08",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87534016609306,
+      "lng": -73.89847963685509,
+      "street": "Exterior St",
+      "crossStreet": "W 235th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-08-22",
+      "precinct": 50
+    },
+    {
+      "lat": 40.879975535265906,
+      "lng": -73.90423003078604,
+      "street": "Corlear Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-06-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87680275955116,
+      "lng": -73.89888360579748,
+      "street": "Exterior St",
+      "crossStreet": "W 236th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-04-01",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87480497984415,
+      "lng": -73.90423576245588,
+      "street": "Bailey Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-05-29",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87748477284941,
+      "lng": -73.8954218068792,
+      "street": "Corlear Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-04-08",
+      "precinct": 50
+    },
+    {
+      "lat": 40.884910548410666,
+      "lng": -73.89810939719327,
+      "street": "Bailey Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-08-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88178815203617,
+      "lng": -73.89307926101947,
+      "street": "Broadway",
+      "crossStreet": "W 232nd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-05-15",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87899524031722,
+      "lng": -73.90091481048604,
+      "street": "Broadway",
+      "crossStreet": "W 231st St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-03-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88775929933278,
+      "lng": -73.89870311953842,
+      "street": "Exterior St",
+      "crossStreet": "W 236th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-02-07",
+      "precinct": 50
+    },
+    {
+      "lat": 40.885166830823,
+      "lng": -73.8960263914198,
+      "street": "Broadway",
+      "crossStreet": "W 234th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-10-27",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88547627055047,
+      "lng": -73.89871063354728,
+      "street": "Corlear Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-02-20",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88607590926758,
+      "lng": -73.9010727943158,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-05-18",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88055974437905,
+      "lng": -73.90366444917431,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 231st St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-03-22",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8776620139869,
+      "lng": -73.89331432333249,
+      "street": "Corlear Ave",
+      "crossStreet": "W 230th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2025-08-23",
+      "precinct": 50
+    },
+    {
+      "lat": 40.877966860478146,
+      "lng": -73.90109395923663,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 232nd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-01-18",
+      "precinct": 50
+    },
+    {
+      "lat": 40.877443535638776,
+      "lng": -73.90030544088127,
+      "street": "Broadway",
+      "crossStreet": "W 233rd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-03-18",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87789424539029,
+      "lng": -73.89591458520769,
+      "street": "Broadway",
+      "crossStreet": "W 230th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-01-21",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88276964634838,
+      "lng": -73.90660401817638,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-03-31",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88131361149814,
+      "lng": -73.90267764061345,
+      "street": "Exterior St",
+      "crossStreet": "W 232nd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-01-11",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88696845697637,
+      "lng": -73.89926979978301,
+      "street": "Exterior St",
+      "crossStreet": "W 232nd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2025-04-01",
+      "precinct": 50
+    },
+    {
+      "lat": 40.880559638319006,
+      "lng": -73.90280235581619,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 233rd St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-06-12",
+      "precinct": 50
+    },
+    {
+      "lat": 40.877677783468734,
+      "lng": -73.90029923246838,
+      "street": "Corlear Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-03-09",
+      "precinct": 50
+    },
+    {
+      "lat": 40.882230904476096,
+      "lng": -73.89271200161853,
+      "street": "Corlear Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-02-21",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88918920106838,
+      "lng": -73.89417620722107,
+      "street": "Exterior St",
+      "crossStreet": "W 236th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-02-28",
+      "precinct": 50
+    },
+    {
+      "lat": 40.886765731272504,
+      "lng": -73.90022924345463,
+      "street": "Exterior St",
+      "crossStreet": "W 232nd St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-02-09",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88459141923433,
+      "lng": -73.90001758344017,
+      "street": "Exterior St",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-01-13",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8776286027405,
+      "lng": -73.90705549863627,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 236th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-09-16",
+      "precinct": 50
+    },
+    {
+      "lat": 40.879164812703834,
+      "lng": -73.9013097977106,
+      "street": "Exterior St",
+      "crossStreet": "W 233rd St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-09-03",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88229463949911,
+      "lng": -73.9013620142897,
+      "street": "Exterior St",
+      "crossStreet": "W 231st St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2025-11-05",
+      "precinct": 50
+    },
+    {
+      "lat": 40.885310136627744,
+      "lng": -73.89715344220505,
+      "street": "Bailey Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-01-02",
+      "precinct": 50
+    },
+    {
+      "lat": 40.879014248005014,
+      "lng": -73.90026564154769,
+      "street": "Kingsbridge Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-05-02",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87497493951601,
+      "lng": -73.89491601322881,
+      "street": "Corlear Ave",
+      "crossStreet": "W 235th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-08-16",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88701909315805,
+      "lng": -73.89408325348518,
+      "street": "Exterior St",
+      "crossStreet": "W 234th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2026-05-14",
+      "precinct": 50
+    },
+    {
+      "lat": 40.87894863524851,
+      "lng": -73.90304112115109,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "47",
+      "violationDesc": "NO STOPPING-ANYTIME",
+      "issueDate": "2025-04-26",
+      "precinct": 50
+    },
+    {
+      "lat": 40.884376135990266,
+      "lng": -73.89267249440672,
+      "street": "Broadway",
+      "crossStreet": "W 236th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-01-01",
+      "precinct": 50
+    },
+    {
+      "lat": 40.887434762081405,
+      "lng": -73.90336136470968,
+      "street": "Bailey Ave",
+      "crossStreet": "W 234th St",
+      "violationCode": "14",
+      "violationDesc": "NO PARKING-TIME LIMIT",
+      "issueDate": "2026-12-05",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88182671486221,
+      "lng": -73.90685754700982,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2025-07-03",
+      "precinct": 50
+    },
+    {
+      "lat": 40.8793867825592,
+      "lng": -73.8954925966953,
+      "street": "Broadway",
+      "crossStreet": "W 232nd St",
+      "violationCode": "46",
+      "violationDesc": "NO STANDING-DAY/TIME LIMIT",
+      "issueDate": "2026-06-10",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88127415918212,
+      "lng": -73.89913263342468,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "40",
+      "violationDesc": "EXPIRED METER",
+      "issueDate": "2026-01-04",
+      "precinct": 50
+    },
+    {
+      "lat": 40.88672005776242,
+      "lng": -73.89975981314369,
+      "street": "Broadway",
+      "crossStreet": "W 235th St",
+      "violationCode": "21",
+      "violationDesc": "NO PARKING-STREET CLEANING",
+      "issueDate": "2026-01-30",
+      "precinct": 50
+    }
+  ],
+  "meta": {
+    "fetchedAt": "2026-12-07T09:24:57.713Z",
+    "source": "NYC Open Data (illustrative fallback)",
+    "illustrative": true
+  }
+}
